@@ -232,10 +232,9 @@ MIT License - feel free to use this project for learning or your own application
 
 ## 💬 Contact
 
-Built with 💜 by [Your Name]
+Built with 💜 by Nayl
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Twitter: [@yourhandle](https://twitter.com/yourhandle)
+- GitHub: [@floragel](https://github.com/floragel)
 
 ---
 
