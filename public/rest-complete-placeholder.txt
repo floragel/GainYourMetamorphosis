@@ -1,0 +1,6 @@
+<!-- This is a placeholder. In production, replace with an actual MP3 file -->
+<!-- You can download a free sound effect from:
+     - https://freesound.org/
+     - Or use a simple beep/bell sound
+     - Place the file here as rest-complete.mp3
+-->

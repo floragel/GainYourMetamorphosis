@@ -1,0 +1,8 @@
+{
+  "name": "GlowUp AI",
+  "description": "A high-end, AI-powered aesthetic coach for fitness, nutrition, and skincare optimization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
