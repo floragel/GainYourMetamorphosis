@@ -1,4 +1,4 @@
-# 💪 Gain Your Momentum (GYM)
+# 💪 Gain Your Metamorphosis (GYM)
 
 > **AI-Powered Holistic Health & Fitness Platform**
 
@@ -77,8 +77,8 @@ An intelligent fitness coaching application that combines workout tracking, nutr
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/gain-your-momentum.git
-cd gain-your-momentum
+git clone https://github.com/floragel/GainYourMetamorphosis.git
+cd GlowUp-App
 ```
 
 2. **Install dependencies**
@@ -143,7 +143,7 @@ http://localhost:5173
 ## 🏗️ Project Structure
 
 ```
-gain-your-momentum/
+GlowUp-App/
 ├── public/
 │   └── rest-complete.mp3        # Rest timer audio
 ├── src/
